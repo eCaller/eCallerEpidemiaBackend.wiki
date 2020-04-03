@@ -1,1 +1,1 @@
-Consulta la documentación funcional en la Wiki del proyecto eCallerEpidemiaWeb.
+Consulta la documentación técnica en la Wiki del proyecto eCallerEpidemiaWeb.
