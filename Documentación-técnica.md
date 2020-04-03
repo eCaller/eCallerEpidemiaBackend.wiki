@@ -1,1 +1,1 @@
-EN DESARROLLO
+Consulta la documentación funcional en la Wiki del proyecto eCallerEpidemiaWeb.
