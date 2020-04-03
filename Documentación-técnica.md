@@ -1,1 +1,1 @@
-Consulta la documentación técnica en la Wiki del proyecto eCallerEpidemiaWeb: [Wiki-Documentación técnica Aplicación web](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/documentación-técnica)
+Consulte la documentación técnica en la Wiki del proyecto eCallerEpidemiaWeb: [Wiki-Documentación técnica Aplicación web](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/documentación-técnica)
