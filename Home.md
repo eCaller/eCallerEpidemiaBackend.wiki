@@ -6,6 +6,6 @@
 
 # Indice de contenidos
 
-1. [Documentación funcional](Documentación-funcional)
+[1. Documentación funcional](Documentación-funcional)
 
-2. [Documentación técnica](Documentación-técnica)
+[2. Documentación técnica](Documentación-técnica)
