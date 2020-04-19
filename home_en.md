@@ -6,6 +6,6 @@
 
 # Index of contents
 
-[1. Functional description](functional-description) 
+[1. Functional description](functional-description)
 
 [2. Technical description](technical-description)
