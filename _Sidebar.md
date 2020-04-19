@@ -5,7 +5,7 @@
 [2. Documentación técnica](https://github.com/eCaller/eCallerEpidemiaBackEnd/wiki/documentación-técnica)
 
 **Language: English**  
-[Index](https://github.com/eCaller/eCallerEpidemiaBackEnd/wiki/home_en)  
+[Index of contents](https://github.com/eCaller/eCallerEpidemiaBackEnd/wiki/home_en)  
 
 [1. Functional description](https://github.com/eCaller/eCallerEpidemiaBackEnd/wiki/functional-description)  
 [2. Technical description](https://github.com/eCaller/eCallerEpidemiaBackEnd/wiki/technical-description)
