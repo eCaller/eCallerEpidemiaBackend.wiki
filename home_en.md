@@ -1,4 +1,4 @@
-![cabecera_readme](https://github.com/eCaller/eCallerEpidemiaBackEnd/blob/master/docs/img/ecaller-epidemias_gplv3.jpg)
+![cabecera_readme](https://github.com/eCaller/eCallerEpidemiaBackEnd/blob/master/docs/img/cabecera_readme.png)
 
 ![logo](https://github.com/eCaller/eCallerEpidemiaBackEnd/blob/master/docs/img/logo.png)
 
